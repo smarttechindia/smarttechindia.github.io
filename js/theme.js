@@ -1,0 +1,1 @@
+const theme=document.querySelector('#theme');try{document.body.classList.toggle('light',localStorage.getItem('theme')==='light')}catch{}theme.onclick=()=>{document.body.classList.toggle('light');try{localStorage.setItem('theme',document.body.classList.contains('light')?'light':'dark')}catch{}};
